@@ -50,3 +50,6 @@ backend/saved_agents/
 .cache/
 .pytest_cache/
 
+
+# Tool output
+.playwright-mcp/
